@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Recur" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_bg</item>
+    </style>
+    <color name="window_bg">#FBF8FF</color>
+    <color name="icon_bg">#2E3192</color>
+    <color name="icon_accent">#FFB46B</color>
+</resources>
